@@ -1,0 +1,4 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "(test -f src/app/page.tsx || unzip -oq ALMOST-Vercel.zip 'src/*' || python3 -m zipfile -e ALMOST-Vercel.zip .) && sed -i 's/\"node_modules\"/\"node_modules\",\"*.tsx\",\"*.ts\"/' tsconfig.json && npm run build"
+}
